@@ -92,4 +92,4 @@ Cell 1 sets up imports and visualizes GBM paths. Cell 2 generates the Monte Carl
 
 ## License
 
-MIT (or update to your preferred license).
+
