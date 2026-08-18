@@ -13,6 +13,14 @@ DeepMonte explores whether a deep neural network can learn to approximate Monte 
 
 The core idea: Monte Carlo pricing is accurate but computationally expensive (thousands of simulated paths per price). Once a neural network has learned the pricing function from enough Monte Carlo–generated examples, it can produce prices in a single forward pass — no simulation required at inference time.
 
+## Demonstration
+
+Geometric Brownian Motion: 100 Simulated Stock Paths
+<img width="1189" height="590" alt="Image" src="https://github.com/user-attachments/assets/9c5552e1-e203-4bd9-a6f3-d5bba77ec0c7" />
+
+Model Accuracy & Inference Speed
+<img width="1390" height="591" alt="Image" src="https://github.com/user-attachments/assets/1a90dfb7-765c-43ef-8c58-054c8ba680af" />
+
 ## How it works
 
 ### 1. Geometric Brownian Motion (GBM)
